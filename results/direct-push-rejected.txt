@@ -1,0 +1,10 @@
+remote: error: GH013: Repository rule violations found for refs/heads/main.        
+remote: Review all repository rules at https://github.com/HItaniltsiy/Lab15_Git_workflow/rules?ref=refs%2Fheads%2Fmain        
+remote: 
+remote: - Changes must be made through a pull request.        
+remote: 
+remote: - Required status check "build" is expected.        
+remote: 
+To https://github.com/HItaniltsiy/Lab15_Git_workflow
+ ! [remote rejected] 3e91fc0300d1737f8afe9ac0e283642387094bba -> main (push declined due to repository rule violations)
+error: failed to push some refs to 'https://github.com/HItaniltsiy/Lab15_Git_workflow'

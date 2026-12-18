@@ -60,6 +60,11 @@ class CalculatorTest {
     }
 
     @Test
+    void divideByNegativeTruncatesTowardZero() {
+        assertEquals(-3, calc.divide(7, -2));
+    }
+
+    @Test
     void divideByZeroThrows() {
         assertThrows(IllegalArgumentException.class, () -> calc.divide(9, 0));
     }

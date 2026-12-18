@@ -68,4 +68,24 @@ class CalculatorTest {
     void divideByZeroThrows() {
         assertThrows(IllegalArgumentException.class, () -> calc.divide(9, 0));
     }
+
+    @Test
+    void percentOfCalculatesFractionalPercentage() {
+        assertEquals(37.5, calc.percentOf(3, 8));
+    }
+
+    @Test
+    void percentOfReturnsZeroForZeroDenominator() {
+        assertEquals(0.0, calc.percentOf(3, 0));
+    }
+
+    @Test
+    void percentOfReturnsZeroForZeroNumerator() {
+        assertEquals(0.0, calc.percentOf(0, 8));
+    }
+
+    @Test
+    void percentOfReturnsOneHundredForEqualOperands() {
+        assertEquals(100.0, calc.percentOf(8, 8));
+    }
 }

@@ -32,4 +32,12 @@ public final class Calculator {
         }
         return a / b;
     }
+
+    /** Calculates what percentage a represents of b, returning 0.0 when b is zero. */
+    public double percentOf(int a, int b) {
+        if (b == 0) {
+            return 0.0;
+        }
+        return a * 100.0 / b;
+    }
 }

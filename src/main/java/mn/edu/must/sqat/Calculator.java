@@ -21,7 +21,11 @@ public final class Calculator {
         return a * b;
     }
 
-    /** Хоёр бүхэл тоог хуваана. */
+    /**
+     * Хоёр бүхэл тоог хувааж, үр дүнг тэг рүү тасална.
+     *
+     * @throws IllegalArgumentException хуваарь тэг үед
+     */
     public int divide(int a, int b) {
         if (b == 0) {
             throw new IllegalArgumentException("0-д хуваах боломжгүй");
@@ -29,10 +33,10 @@ public final class Calculator {
         return a / b;
     }
 
-    /** Calculates what percentage a represents of b. */
+    /** Calculates what percentage a represents of b, returning 0.0 when b is zero. */
     public double percentOf(int a, int b) {
         if (b == 0) {
-            return 0;
+            return 0.0;
         }
         return a * 100.0 / b;
     }
